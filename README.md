@@ -12,7 +12,6 @@ Unlock insights from your PDF, TXT, and DOCX documents — all processed locally
 - **Privacy First:** All processing happens locally; your documents never leave your system.
 - **Export Results:** Download analysis as CSV files and word cloud images.
 - **Real-time Processing:** Fast document processing with live progress updates.
-- **Open Source:** Built with transparency and open for community contributions.
 
 ---
 
